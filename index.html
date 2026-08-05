@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hagere Bingo</title>
+
+    <!-- Telegram Mini App SDK -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🇪🇹 Hagere Bingo</h1>
+
+    <button onclick="changeLanguage()">
+        🌐 Amharic / English
+    </button>
+</header>
+
+
+<section id="userSection">
+    <h2 id="welcome">Welcome</h2>
+</section>
+
+
+<section id="cartelaSection">
+
+    <h2 id="chooseTitle">
+        Choose your Cartelas
+    </h2>
+
+    <p>
+        Select up to 4 cartelas
+    </p>
+
+    <div id="cartelaList"></div>
+
+    <button id="startBtn" onclick="startGame()">
+        Start Game
+    </button>
+
+</section>
+
+
+<section id="gameSection" style="display:none;">
+
+    <h2>
+        Called Number
+    </h2>
+
+    <div id="calledNumber">
+        Waiting...
+    </div>
+
+
+    <h2>
+        Your Cartelas
+    </h2>
+
+    <div id="myCartelas"></div>
+
+
+    <button onclick="claimBingo()">
+        BINGO
+    </button>
+
+</section>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>
